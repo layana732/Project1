@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Kerala trip</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <style>
+        body {
+            scroll-behavior:smooth;
+            padding-top: 70px;
+        }
+
+        .intro {
+            height: 100vh;
+            background: url('body.jpg') center/cover no-repeat;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .overlay {
+            background: rgba(0,0,0,0.5);
+            padding: 50px;
+            border-radius: 10px;
+        }
+        .card{
+            transition: transform 0.3s ease;
+        }
+        .card:hover{
+            transform: scale(1.05);
+        }
+
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+        .package-box {
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            color:white;
+        }
+
+        .package-box:hover {
+            transform: scale(1.02);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        img, svg {
+            vertical-align: middle;
+            border-radius:50px;
+        }
+        .fa-solid{
+            color:goldenrod;
+        }
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .fa-brands:hover{
+            transform: scale(1.5);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <h2 style="color:white"><img src="logo.svg" height="90" > Kerala Trip</h2>
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto mb-2 fs-5">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#places" class="nav-link">Places</a></li>
+                <li class="nav-item"><a href="#packages" class="nav-link">Package</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="#review" class="nav-link">Review</a></li>
+                <li class="nav-item"><button class="rounded-pill p-2"  type="submit">Login</button></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- intro Section -->
+<section id="home" class="intro">
+    <div class="overlay">
+        <h1 class="display-4">Hidden Gems of Kerala</h1>
+        <p>Explore the unexplored beauty</p>
+        <a href="#places" class="btn btn-primary mt-3">Discover More</a>
+    </div>
+</section>
+<!-- Why Visit kerala -->
+<div class="container-fluid w-100 my-5 ">
+    <h2  class="d-flex justify-content-center mb-4 text-success">Why Visit Kerala?</h2>
+    <p class="text-center">Known as "God's Own Country," Kerala is a top travel destination offering a unique blend of tranquil backwaters, lush hill stations, pristine beaches, and rich cultural heritage.<br> Visitors can enjoy authentic Ayurveda, houseboats, spice plantations, and vibrant festivals, making it a perfect spot for relaxation, nature, and culture.</p>
+</div>
+<div class="container col-md-8">
+ <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="carousel1.jpg" class="d-block w-100 rounded " alt="..." height="600px" width="200px">
+      <div class="carousel-caption d-none d-md-block  rounded-pill rounded-3 overlay">
+        <h4> 🍃Nature</h4>
+        <p>Lush greenery, backwaters, and peaceful landscapes make Kerala a paradise.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="carousel2.webp" class="d-block w-100 rounded" alt="..." height="600px" width="200px">
+      <div class="carousel-caption d-none d-md-block  rounded-pill rounded-3 overlay">
+        <h4>😋Kerala Food</h4>
+        <p>Enjoy authentic Kerala cuisine with rich flavors and traditional dishes.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="carousel3.webp" class="d-block w-100 rounded" alt="..." height="600px" width="200px">
+      <div class="carousel-caption d-none d-md-block  rounded-pill rounded-3 overlay">
+        <h4>💃Culture</h4>
+        <p>Experience Kathakali, festivals, and vibrant traditions.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+
+<!-- Places  -->
+<section id="places" class="container my-5">
+    <h2 class="text-center mb-4 text-success">Top Hidden Places</h2>
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+        <!-- Place 1 -->
+     <div class="col">
+        <div class="card">
+            <img src="card1.jpg" class="card-img-top" style="height:200px;object-fit:cover;" alt="...">
+            <div class="card-body">
+                <h5 class="card-title"><b>VALIYAPARAMBA<br>BACKWATERS</b></h5>
+                <p class="card-text">Valiyaparamba backwaters, located in Kasaragod, North Kerala, is a serene, less-commercialized, and scenic, third-largest backwater destination formed by four rivers. </p>
+                <a href="#" class="btn btn-primary w-100">Explore more</a>
+            </div>
+        </div>
+     </div>
+
+
+        <!-- Place 2 -->
+       <div class="col">
+        <div class="card">
+            <img src="card2.jpeg" class="card-img-top" style="height:200px;object-fit:cover;" alt="...">
+            <div class="card-body">
+                <h5 class="card-title"><b>DHARMADAM<br>ISLAND</b></h5>
+                <p class="card-text">Dharmadam Island is a small 2-hectare private island in Thalassery, Kannur District, Kerala. It lies about 100 metres from the mainland at Dharmadam. The island attracts migratory birds.</p>
+                <a href="#" class="btn btn-primary w-100">Explore more</a>
+            </div>
+        </div>
+     </div>
+     <!-- place 3 -->
+      <div class="col">
+        <div class="card">
+            <img src="card3.jpeg" class="card-img-top" style="height:200px;object-fit:cover;" alt="...">
+            <div class="card-body">
+                <h5 class="card-title"><b>KOLUKKUMALAI<br>PEACK</b></h5>
+                <p class="card-text">Kolukkumalai Peak, rising to approximately 2,160-2,170 meters (over 7,000 feet) in the Theni district of Tamil Nadu near Munnar, is world-renowned as the highest tea plantation.</p>
+                <a href="#" class="btn btn-primary w-100">Explore more</a>
+            </div>
+        </div>
+     </div>
+     <!-- place 4 -->
+      <div class="col">
+        <div class="card">
+            <img src="card4.jpeg" class="card-img-top" style="height:200px;object-fit:cover;" alt="...">
+            <div class="card-body">
+                <h5 class="card-title"><b>MUNROE<br>ISLAND</b></h5>
+                <p class="card-text">Munroe (Mundrothuruthu) is a serene cluster of eight small islets in Kerala's Kollam district, located at the confluence of the Kallada River and Ashtamudi Lake. </p>
+                <a href="#" class="btn btn-primary w-100">Explore more</a>
+            </div>
+        </div>
+     </div>
+     <!-- place 5 -->
+      <div class="col">
+        <div class="card">
+            <img src="card5.jpeg" class="card-img-top" style="height:200px;object-fit:cover;" alt="...">
+            <div class="card-body">
+                <h5 class="card-title"><b>NELLIAMPATHI<br>HILLS</b></h5>
+                <p class="card-text">Nelliyampathy is a hill station within the Nelliyampathy Forest Reserve, in the southwest Indian state of Kerala.</p>
+                <a href="#" class="btn btn-primary w-100">Explore more</a>
+            </div>
+        </div>
+     </div>
+     <!-- place 6 -->
+      <div class="col">
+        <div class="card">
+            <img src="card6.jpeg" class="card-img-top" style="height:200px;object-fit:cover;" alt="...">
+            <div class="card-body">
+                <h5 class="card-title"><b>MUZHAPPILANGAD<br>BEACH</b></h5>
+                <p class="card-text">Muzhappilangad Beach in Kerala is Asia's longest drive-in beach and the only one in Kerala, spanning 4-5 km of hard-packed sand.</p>
+                <a href="#" class="btn btn-primary w-100">Explore more</a>
+            </div>
+        </div>
+     </div>
+    </div>
+</section>
+
+<!-- Travel package -->
+
+<section id="packages" class="container my-5">
+    <h2 class="text-center text-success mb-5">Travel Packages</h2>
+
+    <!-- Package 1 -->
+    <div class="row align-items-center mb-4 p-3 rounded  package-box bg-dark bg-gradient">
+        <div class="col-md-4">
+            <img src="pkg1.jpeg" class="img-fluid-start rounded-pill">
+        </div>
+        <div class="col-md-5">
+            <h4>Backwater Escape</h4>
+            <p>2 Days |<sapn style="color:rgb(22, 193, 199)"> Alleppey</sapn>
+            </p>
+            <p>Enjoy a peaceful houseboat journey through Kerala backwaters.</p>
+            <button class="btn btn-outline-primary mt-2" data-bs-toggle="collapse" data-bs-target="#more1">
+                Click here to know more</button>
+    
+            <div class="collapse mt-3" id="more1">
+                <div class="p-3 text-success bg-white border rounded">
+                    <p><strong>Includes:</strong> Houseboat stay, meals, sightseeing</p>
+                    <p><strong>Activities:</strong> Canoeing, village walk</p>
+                    <p><strong>Best Time:</strong> October to March</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 text-center">
+            <h5 class="text-success">₹8999</h5>
+            <button class="btn btn-primary mt-2">Book Now</button>
+        </div>
+    </div>
+
+    <!-- Package 2 -->
+    <div class="row align-items-center mb-4 p-3 rounded  package-box bg-dark bg-gradient">
+        <div class="col-md-4">
+            <img src="pkg2.jpeg" class="img-fluid-start rounded-pill">
+        </div>
+        <div class="col-md-5">
+            <h4>Hill Station Trip</h4>
+            <p>3 Days |<span  style="color:rgb(22, 193, 199)"> Munnar</span></p>
+            <p>Explore tea plantations, waterfalls, and cool climate.</p>
+            <button class="btn btn-outline-primary mt-2" data-bs-toggle="collapse" data-bs-target="#more2">
+                Click here to know more</button>
+    
+            <div class="collapse mt-3" id="more2">
+                <div class="p-3 text-success bg-white border rounded">
+                    <p><strong>Includes:</strong> stay, meals, sightseeing</p>
+                    <p><strong>Activities:</strong> Boating,Trekking,visiting tea estates</p>
+                    <p><strong>Best Time:</strong> September to February</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 text-center">
+            <h5 class="text-success">₹4999/day</h5>
+            <button class="btn btn-primary mt-2">Book Now</button>
+        </div>
+    </div>
+
+    <!-- Package 3 -->
+    <div class="row align-items-center mb-4 p-3 rounded  package-box bg-dark bg-gradient">
+        <div class="col-md-4">
+            <img src="pkg3.jpeg" class="img-fluid rounded-pill">
+        </div>
+        <div class="col-md-5">
+            <h4>Beach Holiday</h4>
+            <p>1 Days |<span  style="color:rgb(22, 193, 199)"> Kochi</span></p>
+            <p>Relax at Kerala's scenic beaches and enjoy sunset views.</p>
+            <button class="btn btn-outline-primary mt-2" data-bs-toggle="collapse" data-bs-target="#more3">
+                Click here to know more</button>
+    
+            <div class="collapse mt-3" id="more3">
+                <div class="p-3 text-success bg-white border rounded">
+                    <p><strong>Includes:</strong> stay, meals, sightseeing</p>
+                    <p><strong>Activities:</strong> Surfing, observing dolphins, beach cycling</p>
+                    <p><strong>Best Time:</strong> October to March</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 text-center">
+            <h5 class="text-success">₹2499</h5>
+            <button class="btn btn-primary mt-2">Book Now</button>
+        </div>
+    </div>
+
+     <!-- Package 4 -->
+    <div class="row align-items-center mb-4 p-3 rounded  package-box bg-dark bg-gradient">
+        <div class="col-md-4">
+            <img src="pkg4.jpeg" class="img-fluid rounded-pill">
+        </div>
+        <div class="col-md-5">
+            <h4>Culinary Delights</h4>
+            <p>1 Days | <span  style="color:rgb(22, 193, 199)">Kozhikkode</span></p>
+            <p> "Food Capital of Kerala," celebrated for its unique Malabar cuisine </p>
+            <button class="btn btn-outline-primary mt-2" data-bs-toggle="collapse" data-bs-target="#more4">
+                Click here to know more</button>
+    
+            <div class="collapse mt-3" id="more4">
+                <div class="p-3 text-success bg-white border rounded">
+                    <p><strong>Includes:</strong> stay, meals, sightseeing</p>
+                    <p><strong>Activities:</strong>exploring S.M Street, sunset at beach, experience the food scene </p>
+                    <p><strong>Best Time:</strong> October to March</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 text-center">
+            <h5 class="text-success">₹2499</h5>
+            <button class="btn btn-primary mt-2">Book Now</button>
+        </div>
+    </div>
+
+     <!-- Package 5-->
+    <div class="row align-items-center mb-4 p-3 rounded  package-box bg-dark bg-gradient">
+        <div class="col-md-4">
+            <img src="pkg5.jpeg" class="img-fluid rounded-pill">
+        </div>
+        <div class="col-md-5">
+            <h4>Heritage city</h4>
+            <p>2 Days | <span  style="color:rgb(22, 193, 199)">Trivandrum</span></p>
+            <p> known for the ultra-rich Sree Padmanabhaswamy Temple, scenic beaches like Kovalam, and its rich royal heritage, and museums.</p>
+            <button class="btn btn-outline-primary mt-2" data-bs-toggle="collapse" data-bs-target="#more5">
+                Click here to know more</button>
+    
+            <div class="collapse mt-3" id="more5">
+                <div class="p-3 text-success bg-white border rounded">
+                    <p><strong>Includes:</strong> stay, meals, sightseeing</p>
+                    <p><strong>Activities:</strong>Cultural &Heritiage visit, beach views, visit poovar island </p>
+                    <p><strong>Best Time:</strong> October to February</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 text-center">
+            <h5 class="text-success">₹4499</h5>
+            <button class="btn btn-primary mt-2">Book Now</button>
+        </div>
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="container my-5">
+    <h2 class="text-center mb-4 text-success">Contact</h2>
+
+    <form>
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="Enter your name">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Enter your email">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4"></textarea>
+        </div>
+
+        <button class="btn btn-success">Send Message</button>
+    </form>
+</section>
+<!-- review -->
+<div id="review" class="container my-5 ">
+    <h2 class="text-center text-success mb-5">Customer Reviews</h2>
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner " style="width:auto">
+            <!-- first review -->
+            <div class="carousel-item active">
+                <div class="row border border-4">
+                    <div class="col-md-3">
+                        <img src="rw1.jpg" height="300px" width="300px" >       
+                    </div>
+                    <div class="col-md-9 border border-3 bg-success bg-gradient">
+                        <h1><b>Ashly</b></h1>
+                        <p><smaller>3 reviews</smaller></p>
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <h6>Verified customer</h6>
+                        <p>Team, Thank you very much for your care and asking during the tour . I spent unforgetable days in Kerala. I have visited Kotchi, Munnar, Tekkady,Allapy and Athrepalli. Awesome places with excellent driver.
+                         Best regards</p>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- review 2 -->
+            <div class="carousel-item">
+                <div class="row border border-4">
+                    <div class="col-md-3">
+                        <img src="rw2.jpeg" height="300px" width="300px">
+                    </div>
+                    <div class="col-md-9 border border-3 bg-success bg-gradient">
+                        <h1><b>Stella</b></h1>
+                        <p>
+                            <smaller>4 reviews</smaller>
+                        </p>
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <h6>Verified customer</h6>
+                        <p>Greetings,
+                            Kerala-Gods Own country Is not Only a saying But it had Become an experience.We booked a package from
+                            Cochin-munnar-thekkady-allepay-cochin sightseeing for 5Days/4Nights.It was an awesome experience for us.
+                            Me and my wife are really happy with the way we have been treated.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- review 3 -->
+            <div class="carousel-item">
+                <div class="row border border-4">
+                    <div class="col-md-3">
+                        <img src="rw3.jpeg" height="300px" width="300px">
+                    </div>
+                    <div class="col-md-9 border border-3 bg-success bg-gradient">
+                        <h1><b>George</b></h1>
+                        <p>
+                            <smaller>3 reviews</smaller>
+                        </p>
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <h6>Verified customer</h6>
+                        <p>We booked a package from Cochin to munnar-allepay-cochin sightseeing. It was a awesome experience for us.
+                            Me and my wife are really happy with the way we have been treated. Firstly, the representative from
+                            Seasonz India, greeshma and neetu guided us well before we our trip start.</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden ">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026  Kerala Trip</p>
+    <a href="https://x.com" ><i class="fa-brands fa-twitter"></i></a><a href="https://whatsapp.com"><i class="fa-brands fa-whatsapp"></i></a><a href="https://facebook.com"><i class="fa-brands fa-facebook"></i></a><a href="https://instagram.com"><i class="fa-brands fa-instagram"></i></a>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
